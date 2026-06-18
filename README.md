@@ -24,3 +24,19 @@ This project analyzes sales performance and forecasts future sales using Linear 
 - Top States by Sales
 - Discount vs Profit
 - Sales Forecast Graph
+
+Project Overview
+
+Business Problem
+
+Dataset Information
+
+Tools & Technologies
+
+Dashboard Screenshots
+
+Key Insights
+
+How to Run
+
+Future Improvements
